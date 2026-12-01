@@ -1,0 +1,10 @@
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.csproj.AssemblyReference.cache
+/workspaces/DemoArchivePub/obj/Release/net10.0/rpswa.dswa.cache.json
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.AssemblyInfoInputs.cache
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.AssemblyInfo.cs
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.csproj.CoreCompileInputs.cache
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.MvcApplicationPartsAssemblyInfo.cs
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.MvcApplicationPartsAssemblyInfo.cache
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.RazorAssemblyInfo.cache
+/workspaces/DemoArchivePub/obj/Release/net10.0/Demo.RazorAssemblyInfo.cs
